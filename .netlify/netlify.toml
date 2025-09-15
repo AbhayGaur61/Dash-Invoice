@@ -1,0 +1,30 @@
+plugins = []
+functionsDirectory = "F:\\Abhay-Spark_2\\netlify\\functions"
+functionsDirectoryOrigin = "config-v1"
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "F:\\Abhay-Spark_2\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm"
+functions = "F:\\Abhay-Spark_2\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
